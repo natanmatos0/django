@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        h1 {
+            color: #4CAF50;
+        }
+        form {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border: 1px solid #4CAF50;
+            border-radius: 5px;
+            width: 300px;
+        }
+        input:not([type="checkbox"]):not([type="submit"]), textarea, select {
+            background-color: #333;
+            color: white;
+            border: 1px solid #4CAF50;
+            padding: 8px;
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 15px;
+        }
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+            accent-color: #4CAF50;
+            transform: scale(1.2);
+            vertical-align: middle;
+        }
+        label {
+            vertical-align: middle;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            margin-bottom: 0;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>Adicione suas tarefas aqui</h1>
+    <form action="" method="post"> 
+        {% csrf_token %}
+        {{form}}
+        <input type="submit" value="enviar">
+    </form>
+</body>
+</html>
